@@ -1,4 +1,4 @@
-# Local Bonsai-2 27B on a single P100: 8.5 → 24.5 t/s (29 t/s on short prompts)
+# Bonsai 2.0 - 27B at 29 t/s on a $150 P100 GPU
 
 Bonsai-2 27B (PrismML's ternary model built on Qwen3.8-27B) with llama.cpp on one Tesla P100 16 GB
 (Pascal, sm_60, no dp4a): 29.1 t/s decode with short prompts, about 23 t/s at a typical session context.
